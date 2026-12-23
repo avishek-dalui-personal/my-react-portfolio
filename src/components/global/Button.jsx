@@ -1,0 +1,28 @@
+// import React from 'react'
+
+// const Button = (props) => {
+//   return (
+//     <div>
+//         <button className='bg-[#C8FF5A] rounded-[99px] text-black text-[16px] px-[20px] py-3 font-semibold' style={{color:props.color, backgroundColor:props.bg}}>{props.text} ↗</button>
+//     </div>
+//   )
+// }backgroundColor
+
+// export default Button
+
+
+import React from 'react';
+
+const Button = (props) => {
+  return (
+    <button
+      onClick={props.onClickh}
+      className="bg-[#C8FF5A] rounded-full text-[16px] px-5 py-3 font-semibold cursor-pointer hover:scale-104 duration-200 ease-in-out"
+      style={{ color:props.color, backgroundColor:props.bg }}
+    >
+      {props.text} ↗
+    </button>
+  );
+};
+
+export default Button;
