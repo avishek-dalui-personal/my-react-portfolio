@@ -18,7 +18,7 @@ const Button = (props) => {
     <button
       onClick={props.onClickh}
       className="bg-[#C8FF5A] rounded-full text-[16px] px-5 py-3 font-semibold cursor-pointer hover:scale-104 duration-200 ease-in-out"
-      style={{ color:props.color, backgroundColor:props.bg }}
+      style={{ color:props.color, backgroundColor:props.bg, border:props.stroke }}
     >
       {props.text} ↗
     </button>

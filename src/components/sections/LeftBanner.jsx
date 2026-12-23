@@ -4,9 +4,9 @@ import TagSubTitle from './TagSubTitle'
 
 const LeftBanner = () => {
   return (
-    <div className='pr-[64px]'>
+    <div className='lg:pr-[64px]'>
          <TagSubTitle tagText="Available for new projects · 2027" />
-        <h2 className='text-[84px] space-grotesk font-medium text-[#F4F4F6] leading-none mt-[30px] max-w-[460px] mb-[30px]'>
+        <h2 className='text-[4rem] lg:text-[84px] space-grotesk font-medium text-[#F4F4F6] leading-none mt-[30px] max-w-[100%] lg:max-w-[460px] mb-[30px]'>
             Hi, I'm a <span className='instrument-serif italic text-[#C8FF5A]'>Web Designer</span> & Frontend Developer.
         </h2>
         <p className='text-[18px] leading-normal max-w-[90%] text-[#9C9CB2] font-normal'>
@@ -15,7 +15,7 @@ const LeftBanner = () => {
 
         <div className='flex gap-2 mt-[30px]'>
             <Button color={'black'} text={'View My Work'} />     
-            <Button color={'white'} bg={'black'} text={'Contact Me'} />  
+            <Button color={'white'} bg={'black'} text={'Contact Me'} stroke={'1px solid #fff'} />  
         </div>
 
         
