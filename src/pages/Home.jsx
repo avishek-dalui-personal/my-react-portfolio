@@ -3,15 +3,16 @@ import Banner from '../components/sections/Banner'
 import About from './About'
 import Skills from './Skills'
 import Projects from './Projects'
+import Experience from './Experience'
 
 const Home = () => {
   return (
-    <>
-      
+    <>      
       <Banner />      
       <About />
       <Skills />
       <Projects />
+      <Experience />
     </>
    
   )

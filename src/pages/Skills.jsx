@@ -49,7 +49,7 @@ const Skills = () => {
   {
     number: "05",
     title: "AI-Assisted Web Development",
-    description: "Prompt-driven prototyping, code review and rapid iteration — with human craft and judgement on every pixel.",
+    description: "Using AI tools like ChatGPT and Claude to accelerate web development, generate and refine code, troubleshoot issues, improve UI designs, and streamline frontend development workflows.",
     skills: [
       "AI-Assisted Web Development"
     ]
