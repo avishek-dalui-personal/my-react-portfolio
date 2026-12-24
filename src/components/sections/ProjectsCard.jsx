@@ -18,16 +18,22 @@ const ProjectsCard = (props) => {
               </div>
               <div>
                 <h3 className='space-grotesk text-[#F4F4F6] text-[36px] font-medium mb-[4px]'>{elem.title}</h3>
-                <p className='text-[#9C9CB2] text-[16px] font-normal'>A premium Shopify storefront with custom Liquid sections, quick-view and a conversion-focused checkout flow.</p>
+                <p className='text-[#9C9CB2] text-[16px] font-normal'>{elem.description}</p>
               </div>
               <div className='flex gap-2 flex-wrap'>
-                  <span className='block bg-[#1B1B28] border border-[#2A2A3A] rounded-[99px] px-[16px] py-[6px]'>Shopify</span>
-                  <span className='block bg-[#1B1B28] border border-[#2A2A3A] rounded-[99px] px-[16px] py-[6px]'>Liquid</span>
-                  <span className='block bg-[#1B1B28] border border-[#2A2A3A] rounded-[99px] px-[16px] py-[6px]'>GSAP</span>
+                
+                  {elem.skills.map((skill, i)=>{
+
+                      return  <span id={i} className='block bg-[#1B1B28] border border-[#2A2A3A] rounded-[99px] px-[16px] py-[6px]'>{skill}</span>
+
+                  })}
               </div>
-              <div className='flex gap-2.5 flex-wrap'>
-                <Button bg={'#C8FF5A'} color={'#0A0A0F'} text={'Live Preview'} />
-                <Button bg={'black'} color={'#F4F4F6'} text={'Live Preview'} stroke={'1px solid #fff'} />
+              <div className='flex gap-2.5 flex-wrap mt-2'>
+                <Button bg={'#C8FF5A'} color={'#0A0A0F'} text={'Live Preview'} link={elem.livePreview} target={'_blank'} />
+                {elem.ViewProject && (
+                    <Button bg={'black'} color={'#F4F4F6'} text={'View Project'} stroke={'1px solid #fff'} link={elem.ViewProject} target={'_blank'} />
+                )}
+                
               </div>
           </div>
 

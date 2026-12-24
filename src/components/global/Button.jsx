@@ -15,13 +15,13 @@ import React from 'react';
 
 const Button = (props) => {
   return (
-    <button
+    <a href={props.link}
       onClick={props.onClickh}
-      className="bg-[#C8FF5A] rounded-full text-[16px] px-5 py-3 font-semibold cursor-pointer hover:scale-104 duration-200 ease-in-out"
+      className="bg-[#C8FF5A] rounded-full text-[16px] px-5 py-3 font-semibold cursor-pointer hover:scale-104 duration-200 ease-in-out" target={props.target}
       style={{ color:props.color, backgroundColor:props.bg, border:props.stroke }}
     >
       {props.text} ↗
-    </button>
+    </a>
   );
 };
 
