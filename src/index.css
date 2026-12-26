@@ -22,6 +22,10 @@ font-family: "Inter", sans-serif;
   font-weight:normal;
 }
 
+.active-box-workCard h4{
+color:#0A0A0F;
+}
+
 
 @keyframes popupIn {
   0% {
