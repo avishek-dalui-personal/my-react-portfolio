@@ -1,126 +1,35 @@
 import React from 'react'
+import ContactForm from '../components/sections/ContactForm'
+import TagSubTitle from '../components/sections/TagSubTitle'
+import TitleSection from '../components/sections/TitleSection'
+import ContactSocial from '../components/sections/ContactSocial'
 
 const Contact = () => {
   return (
-    <section className='py-[96px]'>
-        <div className='container mx-auto px-4 py-2.5'>
-          <div className="w-full  p-7 sm:p-9 shadow-2xl" >        
-         
-            <form className="space-y-6">
-              {/* Your Name */}
-              <div>
-                <label
-                  htmlFor="name"
-                  className="block text-[15px] font-normal text-white mb-2.5"
-                >
-                  Your name
-                </label>
-                <input
-                  id="name"
-                  type="text"
-                  placeholder="Jane Cooper"
-                  className="w-full rounded-2xl bg-[#0a0a0f] border border-white/[0.08] px-5 py-4 text-[15px] text-white placeholder-zinc-500 outline-none transition-colors focus:border-limeAccent/60 focus:ring-1 focus:ring-limeAccent/30"
-                />
-              </div>
+    <section className='py-[60px] lg:py-[96px] bg-[#111119] px-4'>
+        <div className='container mx-auto bg-[#12121A] flex flex-wrap w-full p-[20px] md:p-[60px] rounded-[48px] border border-[#2A2A3A] bg-[url("/images/form-grow-bg.png")] bg-size-[40%] bg-left-top bg-no-repeat'>
+          
+            <div className='w-1/1 lg:w-1/2'>
+                 <TagSubTitle tagText="06 — Contact" />
 
-              {/* Email Address */}
-              <div>
-                <label
-                  htmlFor="email"
-                  className="block text-[15px] font-normal text-white mb-2.5"
-                >
-                  Email address
-                </label>
-                <input
-                  id="email"
-                  type="email"
-                  placeholder="jane@company.com"
-                  className="w-full rounded-2xl bg-[#0a0a0f] border border-white/[0.08] px-5 py-4 text-[15px] text-white placeholder-zinc-500 outline-none transition-colors focus:border-limeAccent/60 focus:ring-1 focus:ring-limeAccent/30"
-                />
-              </div>
-
-              {/* Project Type */}
-              <div>
-                <label
-                  htmlFor="projectType"
-                  className="block text-[15px] font-normal text-white mb-2.5"
-                >
-                  Project type
-                </label>
-                <div className="relative">
-                  <select
-                    id="projectType"
-                    defaultValue=""
-                    className="w-full appearance-none rounded-2xl bg-[#0a0a0f] border border-white/[0.08] px-5 py-4 pr-12 text-[15px] text-zinc-500 outline-none transition-colors focus:border-limeAccent/60 focus:ring-1 focus:ring-limeAccent/30"
-                  >
-                    <option value="" disabled>
-                      Choose a project type
-                    </option>
-                    <option value="web-design" className="bg-[#12121a] text-white">
-                      Web Design &amp; UI/UX
-                    </option>
-                    <option value="frontend" className="bg-[#12121a] text-white">
-                      Frontend Development (React)
-                    </option>
-                    <option value="shopify" className="bg-[#12121a] text-white">
-                      Shopify Store
-                    </option>
-                    <option value="wordpress" className="bg-[#12121a] text-white">
-                      WordPress / Elementor
-                    </option>
-                  </select>
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 w-4 h-4 text-zinc-400"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    viewBox="0 0 24 24"
-                  >
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                  </svg>
+                <div className='max-w-[520px]'>
+                    <TitleSection
+                      titileSecText={
+                        <>
+                          Let's Build Something{' '}
+                          <span className='text-[#C8FF5A]'>Great</span> Together.
+                        </>
+                      }
+                    />
                 </div>
-              </div>
-
-              {/* Project Details */}
-              <div>
-                <label
-                  htmlFor="message"
-                  className="block text-[15px] font-medium text-white mb-2.5"
-                >
-                  Tell me about your project
-                </label>
-                <textarea
-                  id="message"
-                  rows={5}
-                  placeholder="Share goals, timeline and any links..."
-                  className="w-full rounded-2xl bg-[#0a0a0f] border border-white/[0.08] px-5 py-4 text-[15px] text-white placeholder-zinc-500 outline-none resize-none transition-colors focus:border-limeAccent/60 focus:ring-1 focus:ring-limeAccent/30"
-                />
-              </div>
-
-              {/* Submit Button */}
-              <button
-                type="submit"
-                className="w-full rounded-full bg-[#C8FF5A] hover:bg-limeHover text-[#09090d] font-semibold text-[16px] py-4 px-6 transition-colors flex items-center justify-center gap-2 cursor-pointer mt-2"
-              >
-                <span>Send Message</span>
-                <svg
-                  className="w-4 h-4"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M7 17L17 7M7 7h10v10"
-                  />
-                </svg>
-              </button>
-            </form>
-          </div>
-
-
+                 <div className='max-w-[560px] mt-6'>
+                  <p className='text-[#9C9CB2] text-[18px]'>Have a project in mind, a site to redesign or a team that needs a senior frontend partner? Tell me about it — I usually reply within 24 hours.</p>
+                </div>
+                <ContactSocial />      
+            </div>
+            <div className='w-1/1 lg:w-1/2 lg:pl-6 mt-10'>
+              <ContactForm />
+            </div>
 
         </div>
     </section>

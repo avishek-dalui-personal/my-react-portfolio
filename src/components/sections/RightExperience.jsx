@@ -7,7 +7,7 @@ const RightExperience = (props) => {
 
      {props.experienceCompany.map((elem, indx)=>{
 
-        return    <div id='indx' className='grid  grid-cols-[20%_3%_75%] gap-4'>
+        return    <div id='indx' className='grid  md:grid-cols-[20%_3%_75%] gap-4 flex-wrap lg:flex-nowrap'>
         <div>
             <span className='text-[#9C9CB2] text-[15px] font-medium'>{elem.date}</span>
         </div>

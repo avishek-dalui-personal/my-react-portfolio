@@ -59,7 +59,7 @@ const Skills = () => {
 
   return (
 
-    <section className='bg-[#181825] py-[96px]'>
+    <section className='bg-[#181825] py-[60px] lg:py-[96px]'>
         <div className='container mx-auto px-4 py-2.5'>
           <div>
               <TagSubTitle tagText="02 — Skills" />

@@ -52,15 +52,15 @@ const About = () => {
     <>
     
       <section className='border-t border-[#000]'>
-        <div className='container mx-auto px-4 py-[96px] flex w-full'>
-              <div className='w-2/3'>
-                  <div className='max-w-[480px]'>
+        <div className='container mx-auto px-4 py-[60px] lg:py-[96px] flex w-full flex-wrap lg:flex-nowrap'>
+              <div className='w-3/3 md:w-2/3'>
+                  <div className='md:max-w-[480px] mb-8 lg:mb-0'>
                       <LeftAbout />
                   </div>
 
                   
               </div>
-              <div className='w-3/3'>
+              <div className='w-3/3 lg:pl-[15px]'>
                   <RightAbout usersAboutBox={aboutBoxCards} aboutJobRole={aboutJobRoleList} />
               </div>
             

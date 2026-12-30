@@ -26,6 +26,16 @@ font-family: "Inter", sans-serif;
 color:#0A0A0F;
 }
 
+.headerNavbar.fixed{
+  background:none;
+  
+}
+
+.headerNavbar.fixed .container .border{
+  background:rgba(10,10,15,0.90);
+  
+}
+
 
 @keyframes popupIn {
   0% {

@@ -85,13 +85,13 @@ const Experience = () => {
 
   return (
        <section className='border-t border-[#000] bg-[#181825]'>
-            <div className='container mx-auto px-4 py-[96px] flex w-full'>
+            <div className='container mx-auto px-4 py-[60px] lg:py-[96px] flex w-full flex-wrap lg:flex-nowrap'>
                 <div className='w-2/3 md:pr-[30px]'>
                    <div className='lg:max-w-[400px]'>
                        <LeftExperience />
                     </div>
                 </div>
-                <div className='w-3/3'>
+                <div className='w-3/3 mt-8 lg:mt-0'>
                     <RightExperience experienceCompany={experienceList} />                     
                 </div>
             </div>            

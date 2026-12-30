@@ -1,9 +1,11 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const Logo = () => {
   return (
     <div>
-         <a href="/"><img src='../images/logo.svg' className='full' alt='Logo' /></a>
+         
+         <Link to='/'><img src='../images/logo.svg' className='full' alt='Logo' /></Link>
     </div>
   )
 }

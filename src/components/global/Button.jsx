@@ -16,8 +16,8 @@ import React from 'react';
 const Button = (props) => {
   return (
     <a href={props.link}
-      onClick={props.onClickh}
-      className="bg-[#C8FF5A] rounded-full text-[16px] px-5 py-3 font-semibold cursor-pointer hover:scale-104 duration-200 ease-in-out" target={props.target}
+      onClick={props.onClickh} targEt={props.targEt}
+      className="bg-[#C8FF5A] rounded-full text-[15px] md:text-[16px] px-5 py-3 font-semibold cursor-pointer hover:scale-104 duration-200 ease-in-out" target={props.target}
       style={{ color:props.color, backgroundColor:props.bg, border:props.stroke }}
     >
       {props.text} ↗

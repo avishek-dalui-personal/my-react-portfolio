@@ -12,7 +12,7 @@ const RightAbout = (props) => {
        <p className='text-[18px] leading-normal  text-[#9C9CB2] font-normal leading-relaxed mt-[24px]'>
             My approach is simple: start with the user, design a system, then craft every pixel in code. Clean structure, thoughtful spacing and smooth interaction — delivered fast, with AI-assisted workflows that keep quality high and iteration quick.
        </p>
-       <div className='flex gap-5 mt-7 flex-wrap'>
+       <div className='flex gap-2 md:gap-5 mt-7 flex-wrap'>
         {props.usersAboutBox.map(function(elem, idx){
 
           return  <AboutRightBoxCard key={idx} aboutJobEx={elem.aboutJobNum} aboutJobParg={elem.aboutJobtext} />

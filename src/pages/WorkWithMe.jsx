@@ -47,7 +47,7 @@ const WorkWithMe = () => {
     ]
 
   return (
-    <section className='py-[96px]'>
+    <section className='py-[60px] lg:py-[96px]'>
         <div className='container mx-auto px-4'>
               <div>
                 <TagSubTitle tagText="05 — Why Work With Me" />

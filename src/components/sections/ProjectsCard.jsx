@@ -4,12 +4,12 @@ import Button from '../global/Button'
 const ProjectsCard = (props) => {
   return (
       
-      <div className='grid grid-cols-12 gap-7 gap-y-[75px]'>
+      <div className='grid grid-cols-1 lg:grid-cols-12 gap-7 gap-y-[75px]'>
         {props.projectList.map(function(elem, indx){
 
            const isLarge = indx % 4 === 0 || indx % 4 === 3;
 
-            return <div key={indx} className={`flex flex-col gap-y-[16px] ${isLarge ? "col-span-7" : "col-span-5"}`}>
+            return <div key={indx} className={`flex flex-col gap-y-[16px] ${isLarge ? "col-span-7" : "col-span-7 lg:col-span-5"}`}>
               <div className='overflow-hidden mb-[15px]'>
                   <img src={elem.image} alt='' className='rounded-[24px]' />     
               </div>
@@ -17,7 +17,7 @@ const ProjectsCard = (props) => {
                 <h4 className='text-[#C8FF5A] text-[13px] font-medium'>{elem.category}</h4> <span className='text-[#9C9CB2] text-[14px] font-medium space-grotesk'>{elem.number}</span>
               </div>
               <div>
-                <h3 className='space-grotesk text-[#F4F4F6] text-[36px] font-medium mb-[4px]'>{elem.title}</h3>
+                <h3 className='space-grotesk text-[#F4F4F6] text-[28px] lg:text-[36px] font-medium mb-[4px]'>{elem.title}</h3>
                 <p className='text-[#9C9CB2] text-[16px] font-normal'>{elem.description}</p>
               </div>
               <div className='flex gap-2 flex-wrap'>
